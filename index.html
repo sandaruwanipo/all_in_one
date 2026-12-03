@@ -1,44 +1,429 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10283f"><title>NIPO | Public Digital Services Portal</title><style>
-:root{--navy:#102b44;--navy2:#1d4461;--gold:#c7a369;--ink:#20344a;--muted:#718093;--bg:#f5f7fa;--line:#e3e9ef}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font:15px/1.55 "Segoe UI",Arial,sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c9a45e;outline-offset:2px}a{text-decoration:none;color:inherit}.topline{background:#0c2135;color:#d2e0eb;font-size:11px;padding:9px 5vw;display:flex;justify-content:space-between;gap:12px}.header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.headerinner{max-width:1390px;margin:auto;padding:16px 28px;display:flex;align-items:center;gap:30px}.logo{display:flex;gap:12px;align-items:center;margin-right:auto}.seal{height:48px;width:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:#f2d49d;font:bold 17px Georgia}.logo strong{display:block;color:var(--navy);font-size:17px;letter-spacing:-.3px}.logo small{display:block;color:var(--muted);font-size:11px}.links{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:650;color:#52667a}.links a:hover{color:#ae843e}.login{background:var(--navy);color:white!important;padding:11px 17px;border-radius:9px;white-space:nowrap}.login:hover{background:#234b6a}.container{max-width:1390px;margin:auto;padding:32px 28px 65px}.hero{background:linear-gradient(112deg,#102b44 0%,#204766 76%,#2d5571 100%);border-radius:22px;padding:48px 52px;position:relative;overflow:hidden;color:white;display:flex;align-items:center;justify-content:space-between;gap:30px}.hero:after{content:"NIPO";position:absolute;right:-12px;bottom:-73px;color:#ffffff0c;font:900 250px Georgia;pointer-events:none}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#e2c18b;font-weight:800}.hero h1{font:700 clamp(31px,3.8vw,51px)/1.13 Georgia;margin:13px 0 15px;max-width:730px}.hero p{color:#d5e1ed;max-width:670px;margin:0}.actions{display:flex;gap:11px;margin-top:25px;flex-wrap:wrap}.primary,.outline{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:12px 17px;font-size:13px;font-weight:750;border:1px solid transparent}.primary{background:#e4bd78;color:#192f43}.primary:hover{background:#f1d59f}.outline{border-color:#ffffff50;color:white;background:#ffffff0d}.outline:hover{background:#ffffff23}.heroart{position:relative;z-index:1;min-width:210px;max-width:260px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.heroart span{border:1px solid #ffffff30;background:#ffffff12;border-radius:15px;padding:20px 14px;text-align:center;backdrop-filter:blur(8px)}.heroart b{display:block;font-size:27px;font-weight:600}.heroart small{font-size:11px;color:#d2dfeb}.heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:31px 0 16px}.heading h2{margin:0;color:var(--navy);font-size:22px;letter-spacing:-.5px}.heading p{margin:4px 0 0;color:var(--muted);font-size:13px}.tag{font-size:11px;color:#52718b;background:#e9f0f6;padding:7px 12px;border-radius:20px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;text-align:left;min-height:205px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 5px 24px #102b4405;transition:transform .18s,border-color .18s,box-shadow .18s}.tile:hover{transform:translateY(-3px);border-color:#d1b586;box-shadow:0 13px 29px #102b4414}.tile .icon{width:47px;height:47px;border-radius:13px;background:#f5f0e6;display:grid;place-items:center;font-size:23px}.tile h3{margin:14px 0 5px;font-size:17px;color:#203b53}.tile p{margin:0;font-size:13px;color:var(--muted);flex:1}.tile .cta{font-size:12px;font-weight:800;color:#a07836;margin-top:17px}.tile[data-id="act"]{border-color:#d9c7a9;background:linear-gradient(140deg,#fff,#fffcf6)}.tile[data-id="act"] .icon{background:#e9f1f6}.tile.private{background:linear-gradient(140deg,#fdfbf6,#fff);border-color:#e5d9c2}.private .cta{color:#173c57}.utility{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:17px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.panel h3{margin:0 0 7px;font-size:17px}.panel p{margin:0 0 16px;color:var(--muted);font-size:13px}.lookup{display:flex;gap:9px}.lookup input{width:100%;min-width:0;border:1px solid #d2dce5;border-radius:9px;padding:12px}.lookup button{background:var(--navy);border:0;border-radius:9px;color:white;font-weight:750;padding:12px 20px;white-space:nowrap}.lookup button:hover{background:#234c6d}.result{margin-top:13px;border-radius:9px;background:#f1f5f8;padding:12px 14px;font-size:13px;color:#53677a;min-height:44px}.result.good{background:#e8f6ee;color:#236347}.result.bad{background:#fff3e6;color:#895d25}.result.err{background:#ffeded;color:#9d3636}.note{display:flex;gap:12px;align-items:start;margin-top:12px;color:#7a8794;font-size:11px}.privacy{display:flex;gap:15px;align-items:center;background:#f6f8fb;border:1px solid #e6edf3;border-radius:11px;padding:15px;margin-top:14px}.privacy .lock{font-size:26px}.privacy strong{display:block;font-size:13px}.privacy small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.preview{display:none}.preview.active{display:block}.previewtop{background:white;border:1px solid var(--line);border-radius:13px 13px 0 0;padding:13px 17px;display:flex;justify-content:space-between;gap:12px;align-items:center}.previewtop strong{font-size:14px}.previewtop p{font-size:11px;color:var(--muted);margin:3px 0 0}.previewtop button{background:#edf2f6;color:#24435d;border:1px solid #d8e2eb;border-radius:8px;padding:9px 13px;font-weight:700}.preview iframe{width:100%;height:78vh;min-height:650px;border:1px solid var(--line);border-top:0;border-radius:0 0 13px 13px;background:white;display:block}.previewlink{font-size:12px;color:#9c7538;font-weight:750}.footer{margin-top:35px;border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:18px;font-size:12px;color:#8290a0}.menuToggle{display:none;border:0;background:#eff3f7;border-radius:9px;padding:8px 11px}
-@media(max-width:1050px){.heroart{display:none}.grid{grid-template-columns:repeat(2,1fr)}.links{gap:14px}}@media(max-width:720px){.headerinner{padding:13px 17px;flex-wrap:wrap}.links{display:none;width:100%;order:4;flex-wrap:wrap}.links.open{display:flex}.menuToggle{display:block}.logo strong{font-size:15px}.container{padding:16px 14px 35px}.hero{padding:31px 23px}.hero h1{font-size:32px}.grid,.utility{grid-template-columns:1fr}.tile{min-height:175px}.heading{align-items:start}.topline{padding:8px 16px}.topline span:last-child{display:none}.footer{display:block}.preview iframe{height:70vh}}
-</style></head><body><div class="topline"><span>National Intellectual Property Office · Sri Lanka</span><span>Digital Services Portal · Demonstration</span></div>
-<header class="header"><div class="headerinner"><a href="./index.html" class="logo"><div class="seal">NIPO</div><div><strong>NIPO Digital Workspace</strong><small>Information, examination and office utilities</small></div></a><button class="menuToggle" id="menuToggle" aria-label="Toggle menu">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#scan">Scanned file lookup</a><a href="https://www.nipo.gov.lk/" target="_blank" rel="noopener">Official NIPO website ↗</a></nav></div></header>
-<main class="container"><section id="landing"><div class="hero"><div><span class="eyebrow">Welcome to the digital workspace</span><h1>One portal. Every essential NIPO service.</h1><p>Open trademark examination tools, GI information, duty rosters and registration resources directly—no account required to browse public services.</p><div class="actions"><a class="primary" href="#services">Explore services →</a><a class="outline" href="#scan">Check file number ↗</a></div></div><div class="heroart"><span><b>45</b><small>Nice classes</small></span><span><b>GI</b><small>Register</small></span><span><b>TM</b><small>File lookup</small></span><span><b>✓</b><small>My tasks</small></span></div></div>
-<div class="heading" id="services"><div><h2>Explore services</h2><p>Choose a service below. Public tools open their own full pages; only Tasks & Schedules requires an officer account.</p></div><span class="tag">Public services · Personal planner</span></div><div class="grid" id="cards"></div>
-<div class="utility" id="scan"><div class="panel"><span class="eyebrow" style="color:#a07836">Quick utility</span><h3>Scanned file number checker</h3><p>Enter a trademark application number to check whether it appears in the published TM.csv dataset. No Excel upload required.</p><div class="lookup"><input id="number" aria-label="Application number" placeholder="e.g. 278594 or LK-T-1-278594"><button id="check">Check file</button></div><div class="result" id="result" aria-live="polite">Enter a number to search.</div><div class="note">ⓘ <span>A matching number indicates presence in the published list only; it does not confirm the current file status.</span></div></div><div class="panel"><span class="eyebrow" style="color:#a07836">How to use the portal</span><h3>Public tools at your fingertips.</h3><p>Open a service card to visit its full webpage directly. No registration is needed to browse these tools.</p><div class="privacy"><span class="lock">🌐</span><div><strong>Open access</strong><small>Class Checker, GI Register, Information Roster, Visitor Portal, Registration Portal and Application Generator open without account creation. Saved records and restricted editing remain protected by database permissions.</small></div></div></div></div></section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File Number Extractor</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+  :root{
+    --bg:#eef1f7; --bg2:#e4e9f5; --card:#ffffff; --ink:#14192b; --muted:#667089; --line:#e1e6f0;
+    --brand:#3b4bd8; --brand2:#7a5af8; --brand-ink:#ffffff; --soft:#eef0ff;
+    --amber:#c76a06; --amber-soft:#fff3e2; --amber-line:#f6c98d;
+    --teal:#0e8f78; --teal-soft:#e3f6f1;
+    --shadow:0 1px 2px rgba(20,25,43,.05),0 10px 30px rgba(40,50,110,.08);
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0f121c; --bg2:#141829; --card:#181d2c; --ink:#eaedf7; --muted:#95a0ba; --line:#283048;
+      --brand:#8190ff; --brand2:#a98bff; --brand-ink:#0c1020; --soft:#212850;
+      --amber:#f5a550; --amber-soft:#35261a; --amber-line:#6b4a24;
+      --teal:#4fd1b5; --teal-soft:#14302b;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:radial-gradient(1200px 500px at 50% -120px,var(--bg2),var(--bg));background-color:var(--bg);
+       color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  .wrap{max-width:920px;margin:0 auto;padding:34px 18px 70px}
 
-<footer class="footer"><span>NIPO Digital Workspace · Independent prototype for review. Not an official NIPO publication.</span><span>Public access does not authorize editing protected records.</span></footer></main>
+  /* header */
+  .hero{display:flex;gap:14px;align-items:center;margin-bottom:22px}
+  .logo{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;color:#fff;
+        background:linear-gradient(135deg,var(--brand),var(--brand2));box-shadow:0 8px 20px rgba(80,90,230,.35)}
+  h1{font-size:26px;margin:0;letter-spacing:-.02em;line-height:1.15}
+  .sub{margin:2px 0 0;color:var(--muted)}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+        padding:20px;margin-bottom:18px}
+  .card h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:700}
+
+  /* drop zone */
+  .drop{display:block;border:2px dashed var(--line);border-radius:14px;padding:36px 16px;text-align:center;
+        cursor:pointer;transition:.18s;background:linear-gradient(180deg,transparent,var(--soft))}
+  .drop:hover,.drop.over{border-color:var(--brand);transform:translateY(-1px)}
+  .drop .ico{width:54px;height:54px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;
+             background:var(--soft);color:var(--brand);transition:.18s}
+  .drop:hover .ico,.drop.over .ico{transform:translateY(-4px)}
+  .drop .big{font-weight:650;font-size:16px}
+  .drop .big u{color:var(--brand);text-decoration-thickness:2px;text-underline-offset:3px}
+  .drop input{display:none}
+  .types{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+  .types span{font:600 11px var(--mono);padding:2px 8px;border-radius:6px;background:var(--card);
+              border:1px solid var(--line);color:var(--muted)}
+  .or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12px;margin:16px 0;text-transform:uppercase;letter-spacing:.08em}
+  .or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+  textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:transparent;
+           color:var(--ink);font:13px/1.45 var(--mono);resize:vertical}
+  textarea:focus,select:focus,button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  button,select{font:inherit}
+  button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;
+         padding:8px 14px;cursor:pointer;transition:.15s;font-weight:550}
+  button:hover{border-color:var(--brand);color:var(--brand)}
+  button.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));border:0;color:var(--brand-ink);
+                 box-shadow:0 6px 16px rgba(90,90,235,.3)}
+  button.primary:hover{color:var(--brand-ink);filter:brightness(1.07)}
+  select{border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card);color:var(--ink)}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .grow{flex:1;min-width:0}
+  .err{margin-top:12px;padding:9px 12px;border-radius:10px;background:var(--amber-soft);color:var(--amber);font-size:14px}
+  .hidden{display:none!important}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .stat span{color:var(--muted);font-size:13px}
+  .stat.p b{color:var(--amber)} .stat.s b{color:var(--teal)} .stat.t b{color:var(--brand)}
+
+  /* chips */
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{display:inline-flex;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:999px;
+        padding:5px 12px 5px 9px;cursor:pointer;user-select:none;font-size:13px;transition:.15s;background:var(--card)}
+  .chip:hover{border-color:var(--brand)}
+  .chip i{width:9px;height:9px;border-radius:50%;background:var(--line);transition:.15s;flex:none}
+  .chip.on{background:var(--teal-soft);border-color:var(--teal)}
+  .chip.on i{background:var(--teal)}
+  .chip.pending.on{background:var(--amber-soft);border-color:var(--amber)}
+  .chip.pending.on i{background:var(--amber)}
+  .chip input{display:none}
+  .chip .n{font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted)}
+  .seg{display:inline-flex;gap:6px}
+  .seg button{padding:5px 12px;font-size:13px;border-radius:999px}
+
+  /* output */
+  .outbox{position:relative;border-radius:14px;padding:16px 16px 16px;background:var(--soft);border:1px solid var(--line)}
+  .out{display:flex;flex-wrap:wrap;gap:6px 0;font:600 16px/1.7 var(--mono);word-break:break-word}
+  .out .tok{padding:0 2px;border-radius:5px}
+  .out .tok:hover{background:var(--card)}
+  .out .sep{color:var(--muted);white-space:pre}
+  .out.empty{color:var(--muted);font-weight:400}
+  .tools label{color:var(--muted);font-size:13px;display:inline-flex;gap:6px;align-items:center}
+  .tools input[type=checkbox]{accent-color:var(--brand)}
+
+  /* table */
+  details summary{cursor:pointer;font-weight:650;list-style:none;display:flex;align-items:center;gap:8px}
+  details summary::before{content:"▸";transition:.15s;color:var(--muted)}
+  details[open] summary::before{transform:rotate(90deg)}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:650;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+  td.num{font-family:var(--mono);font-weight:600}
+  .tag{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--teal-soft);color:var(--teal);white-space:nowrap}
+  .tag.p{background:var(--amber-soft);color:var(--amber)}
+
+  /* page-wide drag overlay */
+  .overlay{position:fixed;inset:0;z-index:50;display:none;place-items:center;
+           background:rgba(40,50,150,.55);backdrop-filter:blur(5px)}
+  .overlay.show{display:grid}
+  .overlay div{border:3px dashed #fff;border-radius:28px;padding:56px 70px;color:#fff;text-align:center;
+               font-size:24px;font-weight:700;letter-spacing:-.01em}
+  .overlay small{display:block;font-size:14px;font-weight:400;opacity:.85;margin-top:6px}
+
+  .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);
+         padding:9px 18px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:60}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .fade{animation:fade .35s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @media (max-width:560px){.stats{grid-template-columns:1fr 1fr 1fr}.stat b{font-size:24px}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="overlay" id="overlay"><div>Drop your report anywhere<small>.doc · .docx · .html · .txt · .csv</small></div></div>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/></svg>
+    </div>
+    <div>
+      <h1>File Number Extractor</h1>
+      <p class="sub">Drop a mark examination report, get every similar-mark file number as one clean row.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".doc,.docx,.html,.htm,.txt,.csv,.tsv">
+      <div class="ico">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      </div>
+      <div class="big">Drag &amp; drop your report here, or <u>browse</u></div>
+      <div class="types"><span>.DOC</span><span>.DOCX</span><span>.HTML</span><span>.TXT</span><span>.CSV</span></div>
+    </label>
+    <div class="or">or paste the table</div>
+    <textarea id="paste" rows="3" placeholder="Paste the table copied from Word or the report page…"></textarea>
+    <div class="row" style="margin-top:12px">
+      <button class="primary" id="go">Extract from pasted text</button>
+      <button id="clear">Clear</button>
+    </div>
+    <div class="err hidden" id="err"></div>
+  </div>
+
+  <div id="results" class="hidden fade">
+    <div class="stats">
+      <div class="stat t"><b id="sTotal">0</b><span>Total marks</span></div>
+      <div class="stat p"><b id="sPend">0</b><span>Pending</span></div>
+      <div class="stat s"><b id="sSel">0</b><span>Selected</span></div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="margin-bottom:12px">
+        <h2 class="grow" style="margin:0">Filter by status <span id="srcInfo" style="text-transform:none;letter-spacing:0;font-weight:500"></span></h2>
+        <div class="seg">
+          <button id="selAll">All</button>
+          <button id="selPending">Pending only</button>
+          <button id="selNone">None</button>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="card">
+      <div class="row tools" style="margin-bottom:12px">
+        <h2 class="grow" style="margin:0">File numbers</h2>
+        <label>Separator
+          <select id="sep"><option value=",">,</option><option value=", " selected>, + space</option></select>
+        </label>
+        <label><input type="checkbox" id="sortChk" checked> Sort</label>
+        <button class="primary" id="copy">Copy row</button>
+      </div>
+      <div class="outbox"><div class="out" id="out"></div></div>
+    </div>
+
+    <div class="card">
+      <details>
+        <summary>Parsed table</summary>
+        <div style="overflow-x:auto">
+          <table><thead><tr><th>File No.</th><th>Owner</th><th>Status</th></tr></thead><tbody id="tbody"></tbody></table>
+        </div>
+      </details>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
 <script>
-// Public dashboard works standalone as an HTML preview; replace URL if the public CSV moves.
-const TM_CSV_URL = "https://raw.githubusercontent.com/sandaruwanipo/nipo-visitor-portal/refs/heads/main/TM.csv";
-const apps=[
-['class','⚖️','Class Checker','Check goods and services against Nice Classification.','https://sandaruwanipo.github.io/class_checker/'],
-['gi','📜','GI Register','Browse the geographical indications register. Editing requires authorization.','https://sandaruwanipo.github.io/GI/'],
-['roster','🗓️','Information Roster','View information desk duty assignments and live roster updates.','https://sandaruwanipo.github.io/info_roster/'],
-['visitor','🏛️','Visitor Portal','Find filing guidance, document checklists and service information.','https://sandaruwanipo.github.io/nipo-visitor-portal/'],
-['registration','📄','Registration Portal','Prepare and preview trademark registration certificates.','https://sandaruwanipo.github.io/registration/'],
-['application','📝','Trademark Application Generator','Complete Form M-01 online and download an editable application PDF with supporting attachments.','https://sandaruwanipo.github.io/application_online_filing/'],
-['act','📚','ACT Web Portal','Access the ACT website using the external public webpage.','https://sandaruwanipo.github.io/act/'],
-['desk','🛎️','Information Desk Portal','Reserved for the Information Desk HTML application.','https://sandaruwanipo.github.io/infodesk/'],
-['todo','🔒','Tasks & Schedules','Personal to-do list, calendar and leave planner. An account is required only here.','officer-login.html']
-];
-const cards=document.getElementById('cards');
-// Public tools open as full standalone pages, like the ACT website.
-// No iframe or homepage authentication is used for public navigation.
-cards.innerHTML=apps.map(([id,ico,title,desc,file])=>{
- const isReady=Boolean(file);
- const url=id==='todo'?'officer-login.html':file;
- const external=id!=='todo';
- const label=id==='desk'?'Coming soon':id==='todo'?'Sign up / Log in':id==='act'?'Open ACT website ↗':'Open service ↗';
- const body=`<span class="icon">${ico}</span><h3>${title}</h3><p>${desc}</p><span class="cta">${label}</span>`;
- if(!isReady)return `<button type="button" class="tile" data-id="desk" aria-label="Information Desk Portal coming soon">${body}</button>`;
- return `<a class="tile ${id==='todo'?'private':''}" data-id="${id}" href="${url}" ${external?'target="_blank" rel="noopener noreferrer"':''}>${body}</a>`;
-}).join('');
-cards.querySelector('[data-id="desk"]')?.addEventListener('click',()=>alert('The Information Desk Portal will be added when its HTML file is available.'));
-document.getElementById('menuToggle').onclick=()=>document.getElementById('links').classList.toggle('open');
-const norm=s=>String(s||'').trim().toUpperCase().replace(/\s+/g,'').replace(/^LK-T-1-/,'').replace(/^0+(?=\d)/,'');
-function col(line){if(line.startsWith('"')){let v='';for(let i=1;i<line.length;i++){if(line[i]==='"'){if(line[i+1]==='"'){v+='"';i++}else break}else v+=line[i]}return v}return line.split(',')[0]}
-let cache=null,stamp=0;
-async function check(){const r=document.getElementById('result'),q=norm(document.getElementById('number').value);r.className='result';if(!q){r.textContent='Please enter an application number.';return;}r.textContent='Checking the published dataset…';try{if(!cache||Date.now()-stamp>180000){const res=await fetch(TM_CSV_URL,{cache:'no-store'});if(!res.ok)throw Error('TM.csv could not be downloaded (HTTP '+res.status+').');const csv=await res.text();cache=new Set(csv.replace(/^\uFEFF/,'').split(/\r?\n/).map(line=>norm(col(line))).filter(Boolean));stamp=Date.now()}if(cache.has(q)){r.classList.add('good');r.textContent='✓ Found in the published TM.csv dataset: '+q}else{r.classList.add('bad');r.textContent='No matching number found in the published TM.csv dataset: '+q}}catch(e){r.classList.add('err');r.textContent='Unable to check right now: '+e.message+' Check the public CSV link and network connection.'}}
-document.getElementById('check').onclick=check;document.getElementById('number').onkeydown=e=>{if(e.key==='Enter')check()};
-</script></body></html>
+(function(){
+  var rows = [];
+  var selected = new Set();
+  var $ = function(id){ return document.getElementById(id); };
+
+  function isPending(s){ return /pending/i.test(s); }
+  function clean(s){ return (s||'').replace(/[\u0000-\u001f]/g,' ').replace(/\s+/g,' ').trim(); }
+
+  /* ---------- Parsers ---------- */
+  function parseBinaryDoc(buf){
+    var re = /[\x0c\x07\r]\s*(\d{4,})\x07([^\x07]*)\x07([^\x07]*)\x07([^\x07\r]*)/g;
+    var attempts = [
+      new TextDecoder('utf-16le').decode(buf),
+      new TextDecoder('utf-16le').decode(buf.subarray(1)),
+      new TextDecoder('windows-1252').decode(buf)
+    ];
+    for (var i=0;i<attempts.length;i++){
+      var out = [], m;
+      re.lastIndex = 0;
+      while ((m = re.exec(attempts[i])) !== null){
+        out.push({no:m[1], owner:clean(m[2]), status:clean(m[4])});
+      }
+      if (out.length) return out;
+    }
+    return [];
+  }
+
+  function rowsFromCells(list){
+    var out = [];
+    list.forEach(function(c){
+      var no = clean(c[0]);
+      if (/^\d{4,}$/.test(no)) out.push({no:no, owner:clean(c[1]), status:clean(c[3] !== undefined ? c[3] : c[c.length-1])});
+    });
+    return out;
+  }
+
+  function parseHtml(html){
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var list = [];
+    doc.querySelectorAll('tr').forEach(function(tr){
+      var cells = Array.prototype.map.call(tr.children, function(td){ return td.textContent; });
+      if (cells.length) list.push(cells);
+    });
+    return rowsFromCells(list);
+  }
+
+  async function parseDocx(buf){
+    var zip = await JSZip.loadAsync(buf);
+    var xml = await zip.file('word/document.xml').async('string');
+    var doc = new DOMParser().parseFromString(xml, 'application/xml');
+    var W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+    var list = [];
+    Array.prototype.forEach.call(doc.getElementsByTagNameNS(W,'tr'), function(tr){
+      var cells = [];
+      Array.prototype.forEach.call(tr.getElementsByTagNameNS(W,'tc'), function(tc){
+        cells.push(Array.prototype.map.call(tc.getElementsByTagNameNS(W,'t'), function(n){ return n.textContent; }).join(''));
+      });
+      if (cells.length) list.push(cells);
+    });
+    return rowsFromCells(list);
+  }
+
+  function parseText(txt){
+    if (/<tr[\s>]/i.test(txt)) { var h = parseHtml(txt); if (h.length) return h; }
+    var list = [];
+    txt.split(/\r?\n/).forEach(function(line){
+      var cells = line.indexOf('\t') > -1 ? line.split('\t') : line.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/);
+      if (cells.length >= 2 && /^\s*\d{4,}\s*$/.test(cells[0])) list.push(cells.map(function(c){ return c.replace(/^"|"$/g,''); }));
+    });
+    var out = rowsFromCells(list);
+    if (out.length) return out;
+    var seen = [];
+    txt.split(/\r?\n/).forEach(function(line){
+      var m = line.match(/^\s*(\d{5,})\b(.*)$/);
+      if (m) seen.push({no:m[1], owner:'', status:clean(m[2])});
+    });
+    return seen;
+  }
+
+  /* ---------- File handling ---------- */
+  async function handleFile(f){
+    showErr('');
+    try{
+      var name = f.name.toLowerCase(), found = [];
+      var buf = new Uint8Array(await f.arrayBuffer());
+      if (buf[0] === 0xD0 && buf[1] === 0xCF) found = parseBinaryDoc(buf);
+      else if (buf[0] === 0x50 && buf[1] === 0x4B) found = await parseDocx(buf);
+      else {
+        var text = new TextDecoder('utf-8').decode(buf);
+        found = /\.html?$/.test(name) ? parseHtml(text) : parseText(text);
+        if (!found.length) found = parseText(text);
+      }
+      load(found, f.name);
+    }catch(e){
+      console.error(e);
+      showErr('Could not read that file. Try saving it as .docx, or paste the table into the box instead.');
+    }
+  }
+
+  function load(found, source){
+    var seen = {}, uniq = [];
+    found.forEach(function(r){ if(!seen[r.no]){ seen[r.no] = 1; uniq.push(r); } });
+    if (!uniq.length){ showErr('No file numbers found. Make sure the file contains the “Similar Marks” table.'); return; }
+    rows = uniq;
+    selected = new Set(rows.map(function(r){ return r.status; }));
+    $('srcInfo').textContent = source ? '· ' + source : '';
+    var res = $('results');
+    res.classList.remove('hidden');
+    res.classList.remove('fade'); void res.offsetWidth; res.classList.add('fade');
+    render();
+    res.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  /* ---------- Rendering ---------- */
+  function join(list){
+    var nums = list.map(function(r){ return r.no; });
+    if ($('sortChk').checked) nums.sort(function(a,b){ return a.length - b.length || (a < b ? -1 : a > b ? 1 : 0); });
+    return nums;
+  }
+
+  function render(){
+    var m = {}, order = [];
+    rows.forEach(function(r){ var s = r.status; if(!(s in m)){ m[s]=0; order.push(s);} m[s]++; });
+
+    var chips = $('chips'); chips.innerHTML = '';
+    order.forEach(function(s){
+      var on = selected.has(s);
+      var lab = document.createElement('label');
+      lab.className = 'chip' + (on ? ' on' : '') + (isPending(s) ? ' pending' : '');
+      var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = on;
+      cb.onchange = function(){ cb.checked ? selected.add(s) : selected.delete(s); render(); };
+      var dot = document.createElement('i');
+      var t = document.createElement('span'); t.textContent = s || '(no status)';
+      var n = document.createElement('span'); n.className = 'n'; n.textContent = m[s];
+      lab.appendChild(cb); lab.appendChild(dot); lab.appendChild(t); lab.appendChild(n);
+      chips.appendChild(lab);
+    });
+
+    var sel = rows.filter(function(r){ return selected.has(r.status); });
+    var nums = join(sel), sep = $('sep').value;
+    var out = $('out'); out.innerHTML = '';
+    out.classList.toggle('empty', !nums.length);
+    if (!nums.length) out.textContent = 'No statuses selected.';
+    nums.forEach(function(n, i){
+      var tok = document.createElement('span'); tok.className = 'tok'; tok.textContent = n; out.appendChild(tok);
+      if (i < nums.length - 1){ var s = document.createElement('span'); s.className = 'sep'; s.textContent = sep; out.appendChild(s); }
+    });
+
+    $('sTotal').textContent = rows.length;
+    $('sPend').textContent = rows.filter(function(r){ return isPending(r.status); }).length;
+    $('sSel').textContent = sel.length;
+
+    var tb = $('tbody'); tb.innerHTML = '';
+    rows.forEach(function(r){
+      var tr = document.createElement('tr');
+      var a = document.createElement('td'); a.className = 'num'; a.textContent = r.no;
+      var b = document.createElement('td'); b.textContent = r.owner;
+      var c = document.createElement('td');
+      var tag = document.createElement('span'); tag.className = 'tag' + (isPending(r.status) ? ' p' : ''); tag.textContent = r.status;
+      c.appendChild(tag);
+      tr.appendChild(a); tr.appendChild(b); tr.appendChild(c); tb.appendChild(tr);
+    });
+  }
+
+  /* ---------- Utilities ---------- */
+  function showErr(m){ var e = $('err'); e.textContent = m; e.classList.toggle('hidden', !m); }
+  function toast(m){ var t = $('toast'); t.textContent = m; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function currentText(){
+    var sel = rows.filter(function(r){ return selected.has(r.status); });
+    return join(sel).join($('sep').value);
+  }
+  function copyText(txt){
+    if (!txt){ toast('Nothing to copy'); return; }
+    var done = function(){ toast('Copied ✓'); };
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta);
+      ta.select(); try{ document.execCommand('copy'); done(); }catch(e){ toast('Press Ctrl+C'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fallback);
+    else fallback();
+  }
+
+  /* ---------- Events ---------- */
+  var drop = $('drop'), overlay = $('overlay'), depth = 0;
+  $('file').addEventListener('change', function(e){ if (e.target.files[0]) handleFile(e.target.files[0]); e.target.value = ''; });
+
+  // whole-page drag & drop
+  function hasFiles(e){ return e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1; }
+  window.addEventListener('dragenter', function(e){ if (!hasFiles(e)) return; e.preventDefault(); depth++; overlay.classList.add('show'); });
+  window.addEventListener('dragover',  function(e){ if (!hasFiles(e)) return; e.preventDefault(); drop.classList.add('over'); });
+  window.addEventListener('dragleave', function(e){ if (!hasFiles(e)) return; depth = Math.max(0, depth - 1); if (!depth){ overlay.classList.remove('show'); drop.classList.remove('over'); } });
+  window.addEventListener('drop', function(e){
+    if (!hasFiles(e)) return;
+    e.preventDefault(); depth = 0; overlay.classList.remove('show'); drop.classList.remove('over');
+    var f = e.dataTransfer.files[0]; if (f) handleFile(f);
+  });
+
+  $('go').onclick = function(){
+    showErr('');
+    var txt = $('paste').value;
+    if (!txt.trim()){ showErr('Paste the table first.'); return; }
+    load(parseText(txt), 'pasted text');
+  };
+  $('clear').onclick = function(){
+    $('paste').value = ''; rows = []; selected = new Set(); showErr('');
+    $('results').classList.add('hidden');
+  };
+  $('selAll').onclick = function(){ selected = new Set(rows.map(function(r){ return r.status; })); render(); };
+  $('selNone').onclick = function(){ selected = new Set(); render(); };
+  $('selPending').onclick = function(){
+    selected = new Set(rows.filter(function(r){ return isPending(r.status); }).map(function(r){ return r.status; })); render();
+  };
+  $('sep').onchange = render;
+  $('sortChk').onchange = render;
+  $('copy').onclick = function(){ copyText(currentText()); };
+})();
+</script>
+</body>
+</html>
